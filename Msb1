@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Check 1</title>
+    <style>
+        /* இது வெப்சைட்டை அழகாக்க (Design) */
+        body { background-color: black; color: #a020f0; text-align: center; font-family: sans-serif; padding-top: 50px; }
+        input { padding: 10px; border-radius: 5px; border: 2px solid #a020f0; background: #222; color: white; }
+        button { padding: 10px 20px; background-color: #a020f0; color: white; border: none; cursor: pointer; border-radius: 5px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <h2>ENTER ALL THOSE BLANK BOXES</h2>
+    <p>correct password only..</p>
+    
+    <input type="password" id="passBox" placeholder="Enter Password">
+    <br>
+    <button onclick="checkData()">SUBMIT</button>
+
+    <script>
+        function checkData() {
+            var input = document.getElementById("passBox").value;
+            
+            // YOUR_SECRET_PASSWORD - இங்கே உங்களோட பாஸ்வேர்டை கொடுங்க
+            var correctPass = "B1AZ3"; 
+            
+            // YOUR_SECOND_PAGE_LINK - அடுத்த பேஜ் ஓட லிங்க் இங்கே கொடுங்க
+            var nextLink = "security2.html";
+
+            if (input === correctPass) {
+                alert("welcome chandrabose you cross the 1 lv security...");
+                window.location.href = nextLink;
+            } else {
+                alert("தப்பான பாஸ்வேர்ட்! நக்கு செத்தப் பயலே!");
+            }
+        }
+    </script>
+
+</body>
+</html>
